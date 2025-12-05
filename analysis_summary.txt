@@ -1,0 +1,11 @@
+Electricity Summary Report
+--------------------------
+Total: 185
+Min: 8
+Max: 17
+Average: 12.33
+
+Monthly Totals:
+2025-01: 60
+2025-02: 58
+2025-03: 67
